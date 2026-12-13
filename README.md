@@ -12,6 +12,35 @@
 
 Vigil turns a phone you no longer use into a camera for your home, your pets or your site cabin. It spots people, vehicles and sounds, and saves clips to your own Google Drive.
 
+### Watching
+
+- **What it sees and hears:** People, pets, vehicles and any movement; smoke alarms, breaking glass, a baby crying, a dog barking and shouting.
+- **Clips that start before the event:** Five seconds of lead-in, so you see the person walk in.
+- **Zones and tripwires:** Watch only the area that matters, and be told when someone crosses a line.
+- **Night and low light:** A brighter picture as it gets dark, a night mode, and the torch on detection.
+- **Up to four cameras:** Each with its own name and settings, shown together on one screen.
+
+### Answering back
+
+- **Live view and talk-back:** A direct, encrypted link between your phones. Hold to talk or open a two-way call.
+- **Deterrents:** A siren, a flashing torch and a spoken warning, by hand or on detection.
+- **Alerts with a picture:** See what set the camera off before you open the app.
+- **Widget and quick tile:** Arm or disarm from your home screen or the pull-down panel.
+
+### Looking back
+
+- **The day on one line:** A 24-hour timeline marked by what was seen.
+- **The day in a minute:** A one-minute time-lapse of each day.
+- **Web viewer:** Watch live, play recordings and arm or disarm from any modern browser.
+- **A rolling recording:** A non-stop recording kept on the camera phone itself, if you want one.
+
+### Privacy and care
+
+- **Privacy masks:** Black out a neighbour's window or the pavement so it is never recorded.
+- **Sound is your choice:** Decide for each camera whether sound is recorded.
+- **Roles for each phone:** Full control or view only, for a child's or a relative's phone.
+- **Looking after itself:** Tamper and health alerts, restarts after a power cut, and Wi-Fi only uploads.
+
 > **Please read before you download:** Some uses of Vigil can break the law. [What the law says](https://torusapps.com/law/#vigil).
 
 ## Download the Vigil APK
