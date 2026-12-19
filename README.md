@@ -1,16 +1,16 @@
-<p align="center"><img src="screens/vigil-icon.svg" width="96" height="96" alt="Vigil icon"></p>
+<p align="center"><img src="screens/vigil-icon.svg" width="96" height="96" alt="Vigil CCTV icon"></p>
 
-<h1 align="center">Vigil</h1>
+<h1 align="center">Vigil CCTV</h1>
 
 <p align="center"><b>A spare phone as a security camera.</b><br>A free Android app. No adverts, no tracking.</p>
 
-<p align="center"><a href="https://torusapps.com/vigil/"><b>Download Vigil APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/vigil/privacy/">Privacy policy</a></p>
+<p align="center"><a href="https://torusapps.com/vigil/"><b>Download Vigil CCTV APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/vigil/privacy/">Privacy policy</a></p>
 
-<p align="center"><img src="screens/vigil-1.webp" width="220" alt="Vigil screen 1"> <img src="screens/vigil-2.webp" width="220" alt="Vigil screen 2"> <img src="screens/vigil-3.webp" width="220" alt="Vigil screen 3"></p>
+<p align="center"><img src="screens/vigil-1.webp" width="220" alt="Vigil CCTV screen 1"> <img src="screens/vigil-2.webp" width="220" alt="Vigil CCTV screen 2"> <img src="screens/vigil-3.webp" width="220" alt="Vigil CCTV screen 3"></p>
 
-## About Vigil
+## About Vigil CCTV
 
-Vigil turns a phone you no longer use into a camera for your home, your pets or your site cabin. It spots people, vehicles and sounds, and saves clips to your own Google Drive.
+Vigil CCTV turns a phone you no longer use into a camera for your home, your pets or your site cabin. It spots people, vehicles and sounds, and saves clips to your own Google Drive.
 
 ### Watching
 
@@ -43,7 +43,7 @@ Vigil turns a phone you no longer use into a camera for your home, your pets or 
 
 > **Please read before you download:** Some uses of Vigil can break the law. [What the law says](https://torusapps.com/law/#vigil).
 
-## Download the Vigil APK
+## Download the Vigil CCTV APK
 
 - **Official download:** [torusapps.com/vigil](https://torusapps.com/vigil/), where you confirm you have read the note above before the APK downloads.
 - **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
@@ -59,6 +59,6 @@ Full details: [privacy policy](https://torusapps.com/vigil/privacy/) and [terms 
 
 ---
 
-Vigil is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
+Vigil CCTV is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
 
 If it's useful to you, you can [buy me a coffee](https://torusapps.com/coffee?from=github). Even one helps, and nothing is ever locked.

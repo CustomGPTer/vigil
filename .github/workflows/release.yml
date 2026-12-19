@@ -17,6 +17,6 @@ jobs:
         with:
           ref: dist
       - name: Publish the release
-        run: gh release create "v${{ inputs.version }}" Vigil.apk --target main --title "Vigil ${{ inputs.version }}" --notes-file NOTES.md
+        run: gh release create "v${{ inputs.version }}" Vigil.apk --target main --title "Vigil CCTV ${{ inputs.version }}" --notes-file NOTES.md
         env:
           GH_TOKEN: ${{ github.token }}
