@@ -1,0 +1,16 @@
+# Build output
+build/
+app/build/
+.gradle/
+.kotlin/
+*.sealed
+
+# Machine-specific
+local.properties
+.idea/
+*.iml
+
+# The signing key and its passwords must never go into a public repository
+signing.properties
+*.jks
+*.p12

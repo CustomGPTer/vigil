@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vigil CCTV</string>
+    <string name="widget_description">Shows whether your cameras are armed, with one button to arm or disarm them.</string>
+    <string name="tile_label">Vigil</string>
+</resources>

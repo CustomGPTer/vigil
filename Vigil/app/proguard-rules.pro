@@ -1,0 +1,17 @@
+-keepattributes *Annotation*, InnerClasses, Signature
+-dontwarn com.google.mediapipe.**
+-keep class com.google.mediapipe.** { *; }
+-keep class com.google.protobuf.** { *; }
+-dontwarn com.google.protobuf.**
+-dontwarn javax.annotation.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+-keepclassmembers class kotlinx.serialization.json.** { *** Companion; }
+-keepclasseswithmembers class uk.jj.vigil.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep,includedescriptorclasses class uk.jj.vigil.**$$serializer { *; }
+-dontwarn javax.lang.model.**
+-dontwarn autovalue.shaded.**
+-dontwarn com.google.auto.value.**
+-keep class org.webrtc.** { *; }
+-dontwarn org.webrtc.**
