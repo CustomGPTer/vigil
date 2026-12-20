@@ -1,5 +1,8 @@
-Vigil CCTV 1.2.2
+Vigil 1.2.3
 
-- Vigil is now called Vigil CCTV on your home screen, in the app list and on the widget.
+New
+- Vigil is now open source under the GNU GPL version 3. Anyone can read the code, check what it does and build it themselves: github.com/CustomGPTer/vigil
+- Settings > About has an "Open source (GPL-3.0)" row that opens the source code and licence, and a credit line.
+- Each release is now checked automatically against the published source, file for file.
 
-Nothing else has changed. Installs over the earlier version and keeps your cameras, settings and clips.
+Nothing else has changed. Install over your current Vigil to keep everything.
